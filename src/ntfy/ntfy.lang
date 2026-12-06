@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the ntfy TOS 7 Docker application.
+# File name MUST be: ntfy.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by build_packages.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy 可让您通过简单的 HTTP PUT 或 POST，从任何脚本或应用向手机或桌面发送推送通知。在网页应用或免费移动应用中订阅主题，即可在备份完成、下载结束或设备需要关注时收到提醒。本应用基于 ntfy 官方 Docker 镜像（Apache-2.0）打包。"
+
+[zh-hk]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy 可讓您透過簡單的 HTTP PUT 或 POST，從任何指令碼或應用程式向手機或桌面傳送推播通知。在網頁應用程式或免費行動應用程式中訂閱主題，即可在備份完成、下載結束或裝置需要關注時收到提醒。本應用程式基於 ntfy 官方 Docker 映像（Apache-2.0）打包。"
+
+[en-us]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[ko-kr]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy를 사용하면 간단한 HTTP PUT 또는 POST만으로 모든 스크립트나 애플리케이션에서 휴대폰이나 데스크톱으로 푸시 알림을 보낼 수 있습니다. 웹 앱이나 무료 모바일 앱에서 주제를 구독하면 백업 완료, 다운로드 종료, 기기 점검 필요 시 알림을 받을 수 있습니다. 공식 ntfy Docker 이미지(Apache-2.0)를 기반으로 패키징되었습니다."
+
+[ja-jp]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy は、シンプルな HTTP PUT/POST であらゆるスクリプトやアプリからスマートフォンやデスクトップへプッシュ通知を送れるサービスです。Web アプリや無料のモバイルアプリでトピックを購読すれば、バックアップ完了、ダウンロード終了、デバイスの異常などを知らせてくれます。公式 ntfy Docker イメージ（Apache-2.0）を基にパッケージ化しました。"
+
+[de-de]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "Mit ntfy senden Sie per einfachem HTTP PUT oder POST Push-Benachrichtigungen aus beliebigen Skripten oder Anwendungen an Ihr Telefon oder Ihren Desktop. Abonnieren Sie Themen in der Web-App oder den kostenlosen mobilen Apps und werden Sie benachrichtigt, wenn Backups fertig sind, Downloads enden oder Geräte Aufmerksamkeit brauchen. Paketiert aus dem offiziellen ntfy-Docker-Image (Apache-2.0)."
+
+[fr-fr]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy vous permet d'envoyer des notifications push vers votre téléphone ou votre ordinateur depuis n'importe quel script ou application, via un simple HTTP PUT ou POST. Abonnez-vous à des sujets dans l'application web ou les applications mobiles gratuites et soyez alerté lorsque les sauvegardes se terminent, les téléchargements finissent ou les appareils requièrent votre attention. Package créé à partir de l'image Docker officielle ntfy (Apache-2.0)."
+
+[it-it]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy ti permette di inviare notifiche push al telefono o al desktop da qualsiasi script o applicazione con un semplice HTTP PUT o POST. Iscriviti agli argomenti nell'app web o nelle app mobili gratuite e ricevi avvisi quando i backup finiscono, i download si completano o i dispositivi richiedono attenzione. Pacchetto basato sull'immagine Docker ufficiale di ntfy (Apache-2.0)."
+
+[es-es]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy te permite enviar notificaciones push a tu teléfono u ordenador desde cualquier script o aplicación con un simple HTTP PUT o POST. Suscríbete a temas en la aplicación web o en las aplicaciones móviles gratuitas y recibe avisos cuando terminen las copias de seguridad, se completen las descargas o los dispositivos necesiten atención. Empaquetado desde la imagen Docker oficial de ntfy (Apache-2.0)."
+
+[hu-hu]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "Az ntfy segítségével egyszerű HTTP PUT vagy POST kéréssel küldhet push értesítéseket telefonjára vagy asztali gépére bármely szkriptből vagy alkalmazásból. Iratkozzon fel témákra a webalkalmazásban vagy az ingyenes mobilalkalmazásokban, és értesüljön, ha a mentések befejeződnek, a letöltések elkészülnek, vagy egy eszköz figyelmet igényel. A hivatalos ntfy Docker-kép (Apache-2.0) alapján csomagolva."
+
+[pl-pl]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy pozwala wysyłać powiadomienia push na telefon lub komputer z dowolnego skryptu lub aplikacji za pomocą prostego żądania HTTP PUT lub POST. Subskrybuj tematy w aplikacji webowej lub bezpłatnych aplikacjach mobilnych i otrzymuj alerty, gdy kopie zapasowe się zakończą, pobieranie dobiegnie końca lub urządzenia będą wymagały uwagi. Spakowano na podstawie oficjalnego obrazu Docker ntfy (Apache-2.0)."
+
+[tr-tr]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy, basit bir HTTP PUT veya POST ile herhangi bir betikten veya uygulamadan telefonunuza ya da masaüstünüze push bildirimleri göndermenizi sağlar. Web uygulamasında veya ücretsiz mobil uygulamalarda konulara abone olun; yedeklemeler bittiğinde, indirmeler tamamlandığında veya cihazlar ilgi gerektirdiğinde bildirim alın. Resmi ntfy Docker görüntüsünden (Apache-2.0) paketlenmiştir."
+
+[ru-ru]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy позволяет отправлять push-уведомления на телефон или компьютер из любого скрипта или приложения простым HTTP-запросом PUT или POST. Подпишитесь на темы в веб-приложении или бесплатных мобильных приложениях и получайте оповещения о завершении резервного копирования, окончании загрузок или событиях, требующих внимания. Пакет собран из официального Docker-образа ntfy (Apache-2.0)."
+
+[pt-pt]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "O ntfy permite-lhe enviar notificações push para o seu telemóvel ou computador a partir de qualquer script ou aplicação com um simples HTTP PUT ou POST. Subscreva tópicos na aplicação web ou nas aplicações móveis gratuitas e receba alertas quando as cópias de segurança terminarem, as transferências concluírem ou os dispositivos precisarem de atenção. Empacotado a partir da imagem Docker oficial do ntfy (Apache-2.0)."
+
+[cs-cz]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[da-dk]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[nl-nl]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[nb-no]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[sv-se]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[el-gr]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[ro-ro]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[th-th]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[vi-vn]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[id-id]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[ar-sa]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."
+
+[he-il]
+name = "ntfy"
+auth = "__PUBLISHER__"
+descript = "ntfy lets you send push notifications to your phone or desktop from any script or application with a simple HTTP PUT or POST. Subscribe to topics in the web app or the free mobile apps and get alerted when backups finish, downloads complete or devices need attention. Packaged from the official ntfy Docker image (Apache-2.0)."

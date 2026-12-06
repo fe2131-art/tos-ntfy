@@ -1,0 +1,28 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: binwiederhier/ntfy:v2.38.3
+    container_name: __APP_ID__
+    command: serve
+    restart: unless-stopped
+    volumes:
+      - /Volume1/DockerAppData/__APP_ID__/cache:/var/cache/ntfy
+      - /Volume1/DockerAppData/__APP_ID__/attachments:/var/lib/ntfy/attachments
+    ports:
+      - "18082:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - NTFY_CACHE_FILE=/var/cache/ntfy/cache.db
+      - NTFY_ATTACHMENT_CACHE_DIR=/var/lib/ntfy/attachments
+    user: "1000:1000"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/v1/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+x-app-meta:
+  web:
+    port: 18082
+    protocol: http
